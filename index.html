@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logoaba.png" type="image/x-icon">
+    <title>Celestia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="estrelas" id="container-estrelas"></div>
+    <div class="nuvens-flutuantes" id="container-nuvens"></div>
+
+    <header id="cabecalho">
+        <nav>
+            <a href="#home" class="logo">
+                <img src="img/logo.png" alt="Logo Celestia">
+            </a>
+
+            <span id="titulo-secao-atual"></span>
+
+
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#tech">Tecnologias</a></li>
+                <li><a href="#process">Processo</a></li>
+                <li><a href="#pricing">Planos</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#team">Equipe</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="img/celestialogo.png" alt="Logo Celestia" class="hero-logo">
+            <p>Desenvolvemos experiências digitais celestiais que elevam seu negócio às estrelas.</p>
+            <a href="#contact" class="cta-button">Comece Sua Jornada</a>
+        </div>
+    </section>
+
+    <section id="services" class="section">
+        <div class="section-badge">Serviços</div>
+        <h2 class="section-title">Bem-vindo!</h2>
+        <p class="section-subtitle">Explore nosso universo de soluções digitais. Criamos desde websites e aplicativos a sistemas robustos, tudo para transformar suas ideias em realidade e impulsionar o crescimento do seu negócio.</p>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <div class="icon-circle">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                </div>
+                <h3>Sistemas Web</h3>
+                <p>Sistemas personalizados para gerenciar processos internos, vendas, estoque e muito mais.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <div class="icon-circle">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                </div>
+                <h3>Aplicativos Mobile</h3>
+                <p>Desenvolvemos apps nativos e híbridos para iOS e Android com experiência de usuário excepcional.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <div class="icon-circle">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                </div>
+                <h3>ChatBots Inteligentes</h3>
+                <p>Automatize seu atendimento com chatbots personalizados e inteligência artificial.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <div class="icon-circle">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                </div>
+                <h3>Responsividade</h3>
+                <p>Criamos sites modernos, otimizados e adaptados para todos os dispositivos, com design celestial único.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <div class="icon-circle">
+                        <i class="fas fa-link"></i>
+                    </div>
+                </div>
+                <h3>Integração APIs</h3>
+                <p>Conectamos seus sistemas com plataformas externas para um fluxo de dados contínuo.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <div class="icon-circle">
+                        <i class="fas fa-server"></i>
+                    </div>
+                </div>
+                <h3>Gestão de Infraestrutura</h3>
+                <p>Otimizamos e gerenciamos sua infraestrutura na nuvem, garantindo sistemas sempre rápidos, seguros e disponíveis.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="dark-section-wrapper">
+        <section id="tech" class="section">
+            <div class="section-badge">Tecnologias</div>
+            <h2 class="section-title">O que dominamos</h2>
+            <p class="section-subtitle">Trabalhamos na vanguarda da inovação. Utilizamos as tecnologias mais poderosas e atuais do mercado para construir soluções de alta performance, seguras e escaláveis, garantindo a excelência do seu projeto.</p>
+            <div class="tech-grid">
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/react.png" alt="Logo do React">
+                    </div>
+                    <h4>React</h4>
+                    <p>Frontend</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/type.png" alt="Logo do TypeScript">
+                    </div>
+                    <h4>TypeScript</h4>
+                    <p>Frontend</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/angular.png" alt="Logo do Angular">
+                    </div>
+                    <h4>Angular</h4>
+                    <p>Frontend</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/java.png" alt="Logo do Java">
+                    </div>
+                    <h4>Java</h4>
+                    <p>Backend</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/go.png" alt="Logo do Golang">
+                    </div>
+                    <h4>Golang</h4>
+                    <p>Backend</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/node.png" alt="Logo do Node.js">
+                    </div>
+                    <h4>Node.js</h4>
+                    <p>Backend</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/reactn.png" alt="Logo do React Native">
+                    </div>
+                    <h4>React Native</h4>
+                    <p>Mobile</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/kotlin.png" alt="Logo do Kotlin">
+                    </div>
+                    <h4>Kotlin</h4>
+                    <p>Mobile</p>
+                </div>
+        
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/flutter.png" alt="Logo do Flutter">
+                    </div>
+                    <h4>Flutter</h4>
+                    <p>Mobile</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/aws.png" alt="Logo da AWS">
+                    </div>
+                    <h4>AWS</h4>
+                    <p>Cloud</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/supa.png" alt="Logo do Supabase">
+                    </div>
+                    <h4>Supabase</h4>
+                    <p>Cloud</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/fire.png" alt="Logo do Firebase">
+                    </div>
+                    <h4>Firebase</h4>
+                    <p>Cloud</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/postgres.png" alt="Logo do Postgres">
+                    </div>
+                    <h4>Postgres</h4>
+                    <p>Database</p>
+                </div>
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/mongo.png" alt="Logo do MongoDB">
+                    </div>
+                    <h4>MongoDB</h4>
+                    <p>Database</p>
+                </div>
+        
+        
+                <div class="tech-card">
+                    <div class="tech-logo">
+                        <img src="img/docker.png" alt="Logo do Docker">
+                    </div>
+                    <h4>Docker</h4>
+                    <p>DevOps</p>
+                </div>
+        
+            </div>
+        </section>
+    </div>
+
+    <section id="process" class="section">
+        <div class="section-badge">Processo</div>
+        <h2 class="section-title">Processos simples, resultados incríveis</h2>
+        <p class="section-subtitle">Agilizamos sua jornada de trabalho com nossos processos simples e eficientes. Não tenha dor de cabeça, deixe que cuidamos disso.</p>
+        <div class="process-steps">
+            <div class="step">
+                <div class="step-number">01</div>
+                <h3>Faça um orçamento</h3>
+                <p>Contate conosco para obter um orçamento personalizado para suas necessidades específicas.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">02</div>
+                <h3>Agende uma reunião</h3>
+                <p>Fale com nossos especialistas para entender melhor como podemos ajudar sua empresa.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">03</div>
+                <h3>Aumente sua produtividade</h3>
+                <p>Comece a usar nossas poderosas funcionalidades para otimizar processos e alcançar seus objetivos.</p>
+            </div>
+        </div>
+    
+        <hr style="margin: 4rem auto; border: 1px solid rgba(135, 206, 235, 0.3); max-width: 200px;">
+    
+        <h2 class="section-title">Como Trabalhamos</h2>
+        <p class="section-subtitle">Na Celestia, simplificamos o desenvolvimento tecnológico para que você possa focar no que realmente importa: seu negócio.</p>
+        
+        <div class="business-model-container">
+            <div class="business-left">
+                <h3>Solução Completa de Ponta a Ponta</h3>
+                <p>Fornecemos desenvolvimento completo de sistemas, chatbots e websites. Nossos clientes apenas compartilham suas ideias, e nós cuidamos de todo o resto - desde o planejamento inicial até a implementação final e suporte contínuo.</p>
+                
+                <div class="business-features">
+                    <div class="business-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div>
+                            <h4>Você Traz a Ideia</h4>
+                            <p>Compartilhe sua visão e objetivos de negócio. Não precisa se preocupar com detalhes técnicos - esse é o nosso trabalho.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="business-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <div>
+                            <h4>Nós Cuidamos de Tudo</h4>
+                            <p>Desde o design e desenvolvimento até a implementação, testes e lançamento. Nosso processo é transparente, mas você não precisa se envolver nos detalhes técnicos.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="business-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div>
+                            <h4>Suporte Contínuo</h4>
+                            <p>Oferecemos suporte gratuito e contínuo após a entrega do projeto. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="business-right">
+                <div class="commitment-card">
+                    <div class="commitment-header">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>Nosso Compromisso</h3>
+                    </div>
+                    <div class="commitment-item">
+                        <h4>Desenvolvimento Completo</h4>
+                        <p>Design, codificação, testes e implementação</p>
+                        <span class="included">Incluído</span>
+                    </div>
+                    <div class="commitment-item">
+                        <h4>Hospedagem e Infraestrutura</h4>
+                        <p>Configuração e gerenciamento de servidores</p>
+                        <span class="included">Incluído</span>
+                    </div>
+                    <div class="commitment-item">
+                        <h4>Treinamento</h4>
+                        <p>Capacitação da sua equipe para uso</p>
+                        <span class="included">Incluído</span>
+                    </div>
+                    <div class="commitment-item">
+                        <h4>Suporte Técnico</h4>
+                        <p>Totalmente contínuo</p>
+                        <span class="included">Incluído</span>
+                    </div>
+                    <div class="commitment-item">
+                        <h4>Atualizações</h4>
+                        <p>Melhorias e correções mensalmente</p>
+                        <span class="included">Incluído</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="dark-section-wrapper">
+        <section id="pricing" class="section">
+            <div class="section-badge">Planos</div>
+            <h2 class="section-title">Simples, Transparente e Flexível</h2>
+            <p class="section-subtitle">Oferecemos diversos tipos de planos para atender sua necessidade. Todos os nossos planos são flexíveis e podem ser adaptados para atender às suas necessidades específicas.</p>
+            
+            <div class="pricing-grid" id="pricing-content">
+                <div class="pricing-card">
+                    <h3>ChatBot</h3>
+                    <div class="pricing-subtitle">Solução sob medida</div>
+                    <div class="pricing-description">Automatize seu atendimento ao cliente.</div>
+                    <div class="pricing-features">
+                        <div class="feature"><i class="fas fa-check"></i><span>Treinamento com IA</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Integração com WhatsApp</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Respostas automáticas</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Relatórios de conversas</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Atendimento automático</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Suporte contínuo</span></div>
+                    </div>
+                    <button class="pricing-btn secondary">Solicitar Orçamento</button>
+                </div>
+
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Mais popular</div>
+                    <h3>Sistemas Web</h3>
+                    <div class="pricing-subtitle">Solução sob medida</div>
+                    <div class="pricing-description">Sistemas personalizados para seu negócio.</div>
+                    <div class="pricing-features">
+                        <div class="feature"><i class="fas fa-check"></i><span>Desenvolvimento sob medida</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Painel administrativo</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Integrações com APIs</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Atualizações gratuitas</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Suporte contínuo</span></div>
+                    </div>
+                    <button class="pricing-btn primary">Solicitar Orçamento</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>App Mobile</h3>
+                    <div class="pricing-subtitle">Solução sob medida</div>
+                    <div class="pricing-description">Apps nativos ou híbridos para iOS e Android.</div>
+                    <div class="pricing-features">
+                        <div class="feature"><i class="fas fa-check"></i><span>UI/UX Design Personalizado</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Desenvolvimento Nativo/Híbrido</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Integração com APIs</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Publicação nas Lojas</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Painel de Gerenciamento</span></div>
+                        <div class="feature"><i class="fas fa-check"></i><span>Suporte contínuo</span></div>
+                    </div>
+                    <button class="pricing-btn secondary">Solicitar Orçamento</button>
+                </div>
+                
+            </div>
+        </section>
+    </div>
+
+
+    <section id="faq" class="section">
+        <div class="section-badge">FAQ</div>
+        <h2 class="section-title">Perguntas Frequentes</h2>
+        <p class="section-subtitle">Encontre respostas para as perguntas mais comuns sobre nossos serviços e produtos.</p>
+        
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Quais tipos de soluções tecnológicas a Celestia oferece?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Oferecemos desenvolvimento de websites responsivos, aplicativos mobile (iOS e Android), sistemas web personalizados, chatbots inteligentes, integração de APIs e suporte técnico completo. Trabalhamos com as mais modernas tecnologias do mercado.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Quais são os planos para o desenvolvimento de websites?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Trabalhamos com soluções sob medida para websites. Cada projeto é único e personalizado de acordo com suas necessidades específicas. Inclui design responsivo, otimização SEO, painel de controle, hospedagem e suporte contínuo.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>O que é um chatbot personalizado?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Um chatbot personalizado é um assistente virtual criado especificamente para seu negócio. Ele pode automatizar atendimento ao cliente, responder perguntas frequentes, agendar compromissos, coletar dados e muito mais. Utilizamos inteligência artificial para tornar as conversas mais naturais e eficientes.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Vocês oferecem descontos para organizações sem fins lucrativos ou instituições educacionais?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Sim! Temos programas especiais de desconto para ONGs, instituições educacionais e organizações sem fins lucrativos. Entre em contato conosco para conhecer as condições especiais disponíveis para sua organização.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Como contratar os serviços da Celestia?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>É muito simples! Entre em contato conosco através do WhatsApp, e-mail ou clique no botão "Orçamento" no nosso site. Nossa equipe fará uma análise das suas necessidades e apresentará uma proposta personalizada para seu projeto.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">
+                    <h3>Qual é o diferencial da Celestia em relação a outras empresas do setor?</h3>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="faq-answer">
+                    <p>Nosso diferencial está na abordagem completa de ponta a ponta: você traz apenas a ideia e nós cuidamos de todo o resto. Oferecemos processo transparente, suporte contínuo, tecnologias modernas e uma equipe especializada focada em resultados excepcionais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="dark-section-wrapper">
+        <section id="team" class="section">
+            <div class="section-badge">Quem Somos</div>
+            <h2 class="section-title">Nossa Equipe e Missão</h2>
+            <p class="section-subtitle">Somos apaixonados por tecnologia, dedicados a criar soluções inovadoras que transformam negócios.</p>
+            
+            <div class="team-grid-single">
+                <div class="team-member">
+                    <div class="member-photo">
+                        <img src="img/eduardo.jpeg" alt="Eduardo Tomaz">
+                    </div>
+                    <h3>Eduardo Tomaz</h3>
+                    <p class="member-role">Fundador & Desenvolvedor Principal</p>
+                    <p class="member-description">Responsável pela visão técnica e desenvolvimento dos projetos, Eduardo lidera a criação de soluções robustas e inovadoras, garantindo a qualidade e a excelência em cada entrega.</p>
+                </div>
+            </div>
+
+            <div class="mission-tabs">
+                <button class="mission-tab active" data-tab="missao">Missão</button>
+                <button class="mission-tab" data-tab="visao">Visão</button>
+                <button class="mission-tab" data-tab="valores">Valores</button>
+            </div>
+
+            <div class="mission-content">
+                <div class="mission-item active" id="missao">
+                    <h3>Nossa Missão</h3>
+                    <p>Ser reconhecida como referência em inovação tecnológica, criando soluções que transformam a maneira como as empresas operam e se conectam com seus clientes. Buscamos um futuro onde a tecnologia seja acessível, intuitiva e eficaz para todos os tipos de negócios.</p>
+                </div>
+                <div class="mission-item" id="visao">
+                    <h3>Nossa Visão</h3>
+                    <p>Transformar ideias em realidade digital, oferecendo soluções tecnológicas de alta qualidade que impulsionam o crescimento e o sucesso de nossos clientes.</p>
+                </div>
+                <div class="mission-item" id="valores">
+                    <h3>Nossos Valores</h3>
+                    <p>Inovação, transparência, qualidade, comprometimento com nossos clientes e paixão por tecnologia são os pilares que guiam todas as nossas decisões e ações.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section id="contact" class="section">
+         <div class="footer-content">
+            <div class="contact-info">
+                <img src="img/logo.png" alt="Logo Celestia" class="footer-logo">
+                <h3>Pronto para elevar seu negócio às estrelas?</h3>
+                <p>Entre em contato conosco e comece sua jornada celestial hoje mesmo!</p>
+            </div>
+            
+            <div class="contact-buttons">
+                <a href="mailto:contato.celestia@outlook.com" class="contact-button">
+                    <i class="fas fa-envelope"></i> E-mail
+                </a>
+                <a href="https://wa.me/5511937043911" class="contact-button">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://www.instagram.com/celestia.tsx/" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://github.com/celestia-tsx" target="_blank" class="social-link">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="https://x.com/celestiadevops" target="_blank" class="social-link">
+                    <i class="fab fa-twitter"></i>
+                </a>
+            </div>
+         </div>
+    </section>
+    
+    <footer>
+        <div class="footer-info">
+            <div class="company-info">
+                <h4>Celestia</h4>
+                <p>15.239.786/0001-71</p>
+            </div>
+            <div class="creator-info">
+                <p>Criado por <strong>Eduardo Tomaz</strong></p>
+                <p>&copy; 2025 Celestia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Estrelo -->
+    <div id="chatbot-container">
+        <div id="chatbot-bubble">
+            <img src="img/estrelo1.png" alt="Ícone do Chatbot Estrelo" id="chatbot-icon" onerror="this.onerror=null;this.src='https://placehold.co/60x60/4a90e2/ffffff?text=E';">
+        </div>
+        <div id="chatbot-window" class="hidden">
+            <div id="chatbot-header">
+                <img src="img/estrelo1.png" alt="Logo Estrelo" class="header-logo" onerror="this.onerror=null;this.src='https://placehold.co/40x40/ffffff/4a90e2?text=E';">
+                <span>Estrelo</span>
+                <button id="close-chatbot">&times;</button>
+            </div>
+            <div id="chatbot-messages"></div>
+            <div id="chatbot-input-container">
+                 <div id="quick-replies"></div>
+                 <div id="chatbot-input-area">
+                    <input type="text" id="chatbot-input" placeholder="Digite sua mensagem...">
+                    <button id="chatbot-send">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
